@@ -2,6 +2,8 @@
 Caligraphy/
 Caligraphy_preprocessed/
 Caligraphy_preprocessed_96/
+Caligraphy_preprocessed_128_*/
+Caligraphy_dataset_96/
 data/
 dataset/
 datasets/
@@ -20,6 +22,7 @@ metadata.csv
 *_metadata.csv
 preprocessing_failures.csv
 *.jsonl
+*.bak
 
 # model outputs
 checkpoints/

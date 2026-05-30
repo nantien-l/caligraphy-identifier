@@ -6,3 +6,7 @@ matplotlib
 opencv-python
 scipy
 jupyter
+torch
+torchvision
+timm
+scikit-learn
