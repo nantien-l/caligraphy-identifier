@@ -2,6 +2,7 @@
 Caligraphy/
 Caligraphy_preprocessed/
 Caligraphy_preprocessed_96/
+Caligraphy_preprocessed_96_*/
 Caligraphy_preprocessed_128_*/
 Caligraphy_dataset_96/
 data/
@@ -16,6 +17,15 @@ images/
 *.png
 *.webp
 
+!Dataset/
+!Dataset/README.md
+!Dataset/build_dataset_96.py
+!Dataset/calligraphers.txt
+!Dataset/另一組的架構.md
+!preprocess/image_type_profile/
+!preprocess/image_type_profile/samples/
+!preprocess/image_type_profile/samples/*.png
+
 # local self-crawled dataset bundles
 *_bundle*/
 metadata.csv
@@ -23,6 +33,13 @@ metadata.csv
 preprocessing_failures.csv
 *.jsonl
 *.bak
+
+# organized local data folders
+Dataset/Caligraphy_preprocessed_96_*/
+Dataset/Caligraphy_preprocessed_128_*/
+Dataset/*_bundle*/
+dataset_for_training/*
+!dataset_for_training/README.md
 
 # model outputs
 checkpoints/
